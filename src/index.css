@@ -1,16 +1,71 @@
-body {
-  margin: 0;
-  background: #0b0b0b;
-  color: #eee;
-  font-family: Poppins, sans-serif;
-  overflow-x: hidden;
+@import '@fontsource/dm-mono/latin-400.css';
+
+@font-face {
+  font-family: 'DM Sans';
+  src: url('@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 1000;
+  font-display: swap;
+}
+:root {
+  --bg: #f4f4ef;
+  --ink: #111719;
+  --accent: #0069c4;
+  --secondary: #505e67;
+  --line: #929da3;
+  --mono: 'DM Mono', monospace;
+  --gutter: clamp(18px, 5.25vw, 110px);
+  --nav-height: clamp(76px, 6.8vw, 106px);
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.5 'DM Sans', sans-serif;
+  scroll-padding-top: 16px;
+  scroll-behavior: smooth;
 }
 
-html, body, #root {
-  height: 100%;
-  width: 100%;
+*, *::before, *::after { box-sizing: border-box; }
+body, p, h1, h2, dl, dd { margin: 0; }
+a { text-decoration: none; color: inherit; }
+button {
+  color: inherit;
+  background: transparent;
+  padding: 0;
+  border: 0;
+  cursor: pointer;
+  font: inherit;
 }
-
-* {
-  box-sizing: border-box;
+button, a { touch-action: manipulation; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+:is(header, .hero, dialog) :focus-visible { outline-color: white; }
+::selection { color: white; background: var(--accent); }
+.container { width: min(1440px, 100% - var(--gutter) * 2); margin-inline: auto; }
+.skip { position: fixed; top: -100px; left: 1rem; z-index: 10; background: var(--bg); padding: 12px; }
+.skip:focus { top: 1rem; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 11px;
+  border: 1px solid #82919b;
+  border-radius: 100px;
+  min-height: clamp(46px, 3.9vw, 58px);
+  padding-inline: clamp(15px, 1.6vw, 26px);
+  font-size: clamp(14px, 1.15vw, 17px);
+  font-weight: 650;
+  letter-spacing: -.02em;
+  transition: background .2s, border-color .2s, transform .2s;
+}
+.button:hover { border-color: currentColor; transform: translateY(-2px); }
+.primary { color: white; background: var(--accent); border-color: transparent; }
+.primary:hover { background: #00529e; border-color: transparent; }
+@media (max-width: 740px) {
+  :root { --nav-height: 68px; }
+  .actions { gap: 8px; }
+}
+@media (max-width: 365px) {
+  .button { padding-inline: 11px; gap: 7px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
 }

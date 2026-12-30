@@ -1,1 +1,41 @@
-/* Main App styles */
+main { background: linear-gradient(transparent, #a3d4f6 48%, #3198ef) bottom / 100% clamp(140px, 13vw, 220px) no-repeat; }
+.section { border-top: 1px solid var(--line); padding-block: clamp(44px, 5vw, 84px); }
+.section h2 {
+  font-size: clamp(32px, 4.3vw, 70px);
+  line-height: 1.1;
+  font-weight: 500;
+  letter-spacing: -.068em;
+}
+.split { display: grid; grid-template-columns: 33% 1fr; align-items: start; }
+.bio, dt, .headline {
+  font-size: clamp(21px, 2.6vw, 42px);
+  line-height: 1.2;
+  letter-spacing: -.045em;
+  font-weight: 450;
+}
+.stats { display: flex; flex-wrap: wrap; gap: 10px 6%; margin-top: 24px; }
+.stats p, dd, .contact-content > p:not(.headline) { color: var(--secondary); }
+.stats p, dd { font: clamp(12px, 1vw, 16px)/1.55 var(--mono); }
+.stats strong { font-weight: 400; color: var(--accent); }
+dl > div + div { margin-top: clamp(20px, 2.4vw, 36px); }
+dt { font-size: clamp(20px, 2vw, 32px); margin-bottom: 6px; }
+#contact { padding-bottom: 0; }
+.headline { margin-bottom: 12px; }
+.headline span { color: var(--accent); }
+.contact-content .actions { margin: 24px 0 10px; }
+.feedback { min-height: 24px; }
+footer, footer div, footer a { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+footer {
+  grid-column: 1 / -1;
+  padding-block: clamp(64px, 8vw, 124px) 22px;
+  justify-content: space-between;
+  font-weight: 500;
+  font-size: 14px;
+}
+footer a { min-height: 44px; gap: 5px; }
+footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 740px) {
+  .split { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  footer, footer div { gap: 6px 14px; font-size: 13px; }
+  footer { padding-block: 42px 14px; }
+}

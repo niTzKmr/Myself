@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#0876dd"/>
+  <g stroke="white" stroke-width="3.5">
+    <path id="cross" d="M16 4V28M4 16H28"/>
+    <use href="#cross" transform="rotate(30 16 16)"/>
+    <use href="#cross" transform="rotate(60 16 16)"/>
+  </g>
+</svg>
