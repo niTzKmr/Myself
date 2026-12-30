@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 295" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round">
+  <title>Portfolio</title>
+  <g stroke-width="11">
+    <!-- Capital P -->
+    <path d="M19 224 Q63 148 132 71" stroke-width="13"/>
+    <path d="M57 83 C78 50 169 8 235 24 C333 49 182 152 84 173 Q47 182 31 169"/>
+    <!-- o and the lead-in to r -->
+    <path d="M267 150 C251 120 188 194 213 195 C230 196 279 154 261 141 C255 137 258 163 288 163 Q307 163 338 140"/>
+    <path d="M347 134 Q290 192 310 185 C335 175 389 120 394 146" stroke-width="12"/>
+    <!-- t, crossbar and f -->
+    <path d="M434 167 C400 194 370 222 382 190 C395 157 489 81 537 61 Q421 143 396 166"/>
+    <path d="M351 91 C364 110 533 89 617 95" stroke-width="9"/>
+    <path d="M541 102 C510 129 459 188 426 235 C375 311 472 243 470 187 Q470 175 453 184 C477 185 509 185 549 156" stroke-width="9"/>
+    <path d="M541 101 Q493 147 453 197" stroke-width="12"/>
+    <!-- o and looped l -->
+    <path d="M584 152 C572 119 507 197 536 192 Q551 189 581 157 C587 145 572 137 577 150 C617 211 739 83 776 32 C719 64 620 156 632 182 Q643 207 717 145"/>
+    <!-- i and terminal o -->
+    <path d="M720 145 C672 194 708 207 782 151"/>
+    <path d="M740 117 l6 2" stroke-width="13"/>
+    <path d="M813 152 C797 119 727 201 765 193 Q782 189 813 155 C811 150 803 143 807 155 Q820 181 861 160"/>
+  </g>
+</svg>
